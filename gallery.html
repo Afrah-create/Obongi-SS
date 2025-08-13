@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Aringa Secondary School</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/gallery.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img src="assets/school_logo.png" alt="School Logo" class="logo-img">
+                </a>
+                <span class="logo-text">Aringa Secondary</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="academics.html" class="nav-link">Academics</a>
+                </li>
+                <li class="nav-item">
+                    <a href="admissions.html" class="nav-link">Admissions</a>
+                </li>
+                <li class="nav-item">
+                    <a href="news.html" class="nav-link">News</a>
+                </li>
+                <li class="nav-item">
+                    <a href="gallery.html" class="nav-link active">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section gallery-hero">
+        <div class="hero-overlay">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>School Gallery</h1>
+                    <p>Capturing memories and moments at Aringa Secondary School</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upload Section -->
+    <section class="upload-section">
+        <div class="container">
+            <div class="upload-header">
+                <h2>Share Your Memories</h2>
+                <p>Upload photos from school events, activities, and memorable moments</p>
+            </div>
+            <div class="upload-container">
+                <div class="upload-box" id="uploadBox">
+                    <div class="upload-icon">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                    </div>
+                    <h3>Drop your images here</h3>
+                    <p>or <span class="browse-btn">browse files</span></p>
+                    <input type="file" id="fileInput" multiple accept="image/*" hidden>
+                </div>
+                <div class="upload-form">
+                    <div class="form-group">
+                        <label for="imageTitle">Image Title</label>
+                        <input type="text" id="imageTitle" placeholder="Enter image title">
+                    </div>
+                    <div class="form-group">
+                        <label for="imageDescription">Description</label>
+                        <textarea id="imageDescription" placeholder="Describe the image or event"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="imageCategory">Category</label>
+                        <select id="imageCategory">
+                            <option value="events">School Events</option>
+                            <option value="academics">Academics</option>
+                            <option value="sports">Sports & Athletics</option>
+                            <option value="cultural">Cultural Activities</option>
+                            <option value="facilities">School Facilities</option>
+                            <option value="graduation">Graduation</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <button type="button" id="uploadBtn" class="upload-submit-btn">
+                        <i class="fas fa-upload"></i> Upload Images
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Filters -->
+    <section class="gallery-filters">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="events">Events</button>
+                <button class="filter-btn" data-filter="academics">Academics</button>
+                <button class="filter-btn" data-filter="sports">Sports</button>
+                <button class="filter-btn" data-filter="cultural">Cultural</button>
+                <button class="filter-btn" data-filter="facilities">Facilities</button>
+                <button class="filter-btn" data-filter="graduation">Graduation</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Existing school images -->
+                <div class="gallery-item" data-category="facilities">
+                    <img src="assets/block%20B.jpg" alt="School Block B">
+                    <div class="gallery-overlay">
+                        <h4>School Block B</h4>
+                        <p>Main academic building</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="facilities">
+                    <img src="assets/blocka.jpg" alt="School Block A">
+                    <div class="gallery-overlay">
+                        <h4>School Block A</h4>
+                        <p>Administrative block</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="academics">
+                    <img src="assets/classroom.jpg" alt="Classroom">
+                    <div class="gallery-overlay">
+                        <h4>Classroom</h4>
+                        <p>Modern learning environment</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="academics">
+                    <img src="assets/computer-lab.jpg" alt="Computer Lab">
+                    <div class="gallery-overlay">
+                        <h4>Computer Laboratory</h4>
+                        <p>Technology learning center</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="academics">
+                    <img src="assets/library.jpeg" alt="Library">
+                    <div class="gallery-overlay">
+                        <h4>School Library</h4>
+                        <p>Knowledge resource center</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="sports">
+                    <img src="assets/football.jpg" alt="Football Team">
+                    <div class="gallery-overlay">
+                        <h4>Football Team</h4>
+                        <p>School sports activities</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="sports">
+                    <img src="assets/basketball.jpeg" alt="Basketball">
+                    <div class="gallery-overlay">
+                        <h4>Basketball</h4>
+                        <p>Indoor sports facility</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="sports">
+                    <img src="assets/netball.jpeg" alt="Netball Team">
+                    <div class="gallery-overlay">
+                        <h4>Netball Team</h4>
+                        <p>Girls sports team</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="cultural">
+                    <img src="assets/cultural-day.jpg" alt="Cultural Day">
+                    <div class="gallery-overlay">
+                        <h4>Cultural Day</h4>
+                        <p>Celebrating our heritage</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="graduation">
+                    <img src="assets/graduation.jpg" alt="Graduation Ceremony">
+                    <div class="gallery-overlay">
+                        <h4>Graduation Ceremony</h4>
+                        <p>Celebrating achievements</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="facilities">
+                    <img src="assets/dormitory.jpg" alt="Dormitory">
+                    <div class="gallery-overlay">
+                        <h4>Student Dormitory</h4>
+                        <p>Comfortable living spaces</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="events">
+                    <img src="assets/speech-day.jpg" alt="Speech Day">
+                    <div class="gallery-overlay">
+                        <h4>Speech Day</h4>
+                        <p>Annual school event</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Modal -->
+    <div class="modal" id="imageModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <img id="modalImage" src="" alt="">
+            <div class="modal-info">
+                <h3 id="modalTitle"></h3>
+                <p id="modalDescription"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="assets/school_logo.png" alt="School Logo">
+                        <span>Aringa Secondary School</span>
+                    </div>
+                    <p>Excellence in Education</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="academics.html">Academics</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Aringa, Yumbe District, Uganda</p>
+                    <p><i class="fas fa-phone"></i> +256 XXX XXX XXX</p>
+                    <p><i class="fas fa-envelope"></i> info@aringasecondary.edu.ug</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Aringa Secondary School. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>

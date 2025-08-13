@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News & Events | Aringa Secondary School</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <img src="assets/school_logo.png" alt="School Logo" class="logo-img">
+                </a>
+                <span class="logo-text">Aringa Secondary</span>
+
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="academics.html" class="nav-link">Academics</a>
+                </li>
+                <li class="nav-item">
+                    <a href="admissions.html" class="nav-link">Admissions</a>
+                </li>
+                <li class="nav-item">
+                    <a href="news.html" class="nav-link active">News</a>
+                </li>
+                <li class="nav-item">
+                    <a href="gallery.html" class="nav-link">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Static Hero Section -->
+    <section class="page-hero" style="background-image: url('assets/view.jpg');">
+        <div class="container">
+            <h1>News & Events</h1>
+            <p>Stay Updated With The Latest Happenings</p>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="news-grid">
+                <!-- News Item 1 -->
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="assets/graduation.jpg" alt="Graduation Ceremony">
+                        <div class="news-date">
+                            <span class="day">15</span>
+                            <span class="month">AUG</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <h3>Annual Graduation Ceremony 2025</h3>
+                        <p class="news-meta"><i class="far fa-calendar-alt"></i> August 15, 2025 <i class="far fa-clock"></i> 10:00 AM</p>
+                        <p>Join us as we celebrate the achievements of our graduating class of 2025. The ceremony will feature guest speakers and award presentations.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- News Item 2 -->
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="assets/basketball2.jpeg" alt="Sports Day">
+                        <div class="news-date">
+                            <span class="day">22</span>
+                            <span class="month">JUL</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <h3>Annual Sports Day Results</h3>
+                        <p class="news-meta"><i class="far fa-calendar-alt"></i> July 22, 2025</p>
+                        <p>Our students showcased their athletic talents in the annual sports competition. Check out the highlights and winners from this exciting event.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- News Item 3 -->
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="assets/laboratory.jpeg" alt="Science Fair">
+                        <div class="news-date">
+                            <span class="day">10</span>
+                            <span class="month">JUN</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <h3>Science Fair Winners Announced</h3>
+                        <p class="news-meta"><i class="far fa-calendar-alt"></i> June 10, 2025</p>
+                        <p>Congratulations to our students who participated in the regional science fair. Three projects have been selected for the national competition.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- News Item 4 -->
+                <article class="news-card">
+                    <div class="news-image">
+                        <img src="assets/hero-bg.jpg" alt="New Building">
+                        <div class="news-date">
+                            <span class="day">05</span>
+                            <span class="month">MAY</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <h3>New Science Block Inauguration</h3>
+                        <p class="news-meta"><i class="far fa-calendar-alt"></i> May 5, 2025</p>
+                        <p>We are proud to announce the opening of our new state-of-the-art science block, equipped with modern laboratories and learning facilities.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <a href="#" class="page-link active">1</a>
+                <a href="#" class="page-link">2</a>
+                <a href="#" class="page-link">3</a>
+                <a href="#" class="page-link"><i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Calendar -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Upcoming Events</h2>
+                <p>Mark your calendars</p>
+            </div>
+            <div class="events-calendar">
+                <div class="event-item">
+                    <div class="event-date">
+                        <span class="event-day">20</span>
+                        <span class="event-month">AUG</span>
+                    </div>
+                    <div class="event-details">
+                        <h3>Parents-Teachers Meeting</h3>
+                        <p><i class="far fa-clock"></i> 2:00 PM - 4:00 PM</p>
+                        <p><i class="fas fa-map-marker-alt"></i> School Hall</p>
+                    </div>
+                    <a href="#" class="event-btn">More Info</a>
+                </div>
+                <div class="event-item">
+                    <div class="event-date">
+                        <span class="event-day">25</span>
+                        <span class="event-month">AUG</span>
+                    </div>
+                    <div class="event-details">
+                        <h3>Career Guidance Day</h3>
+                        <p><i class="far fa-clock"></i> 9:00 AM - 1:00 PM</p>
+                        <p><i class="fas fa-map-marker-alt"></i> School Grounds</p>
+                    </div>
+                    <a href="#" class="event-btn">More Info</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="assets/school_logo.png" alt="School Logo" class="footer-logo-img">
+                        <span>Aringa Secondary School</span>
+                    </div>
+                    <p>Excellence in Education since 1998</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="academics.html">Academics</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                        <li><a href="news.html">News & Events</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Aringa, Yumbe District, Uganda</p>
+                    <p><i class="fas fa-phone"></i> +256 764922070</p>
+                    <p><i class="fas fa-envelope"></i> info@aringasecondary.ac.ug</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Aringa Secondary School. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="js/main.js"></script>
+</body>
+</html>
